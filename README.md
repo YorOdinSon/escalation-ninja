@@ -1,5 +1,7 @@
 # 🥷 Escalation-Ninja 🥷
 
+> **This project is archived and no longer maintained.** It is kept online for reference only.
+
 A **Go-powered Slack bot** that automates the creation of escalation channels, ensuring that the right people are instantly invited for quick incident response.  
 
 ## 📌 Features  
